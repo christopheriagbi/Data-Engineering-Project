@@ -234,32 +234,7 @@ confidential data to GitHub.
 Exact execution steps depend on the source data, workspace
 configuration, and resources used.
 
-## Learning Resources
 
-The following video chapters provide guidance for the concepts covered
-in this project:
-
-  ------------------------------------------------------------------------------------------------------
-  Timestamp                                                          Topic
-  ------------------------------------------------------------------ -----------------------------------
-  [00:00 ---                                                         Introduction
-  Introduction](https://www.youtube.com/watch?v=Vht4hoRHEek)         
-
-  [00:48 --- What is                                                 ELT concepts
-  ELT](https://www.youtube.com/watch?v=Vht4hoRHEek&t=48s)            
-
-  [02:10 --- Data                                                    Data ingestion
-  Ingestion](https://www.youtube.com/watch?v=Vht4hoRHEek&t=130s)     
-
-  [08:25 --- Building ETL                                            ETL pipeline development
-  Pipelines](https://www.youtube.com/watch?v=Vht4hoRHEek&t=505s)     
-
-  [29:06 --- Orchestration and                                       Workflow orchestration
-  Automation](https://www.youtube.com/watch?v=Vht4hoRHEek&t=1746s)   
-
-  [41:16 --- Building a Full ETL                                     End-to-end pipeline development
-  Pipeline](https://www.youtube.com/watch?v=Vht4hoRHEek&t=2476s)     
-  ------------------------------------------------------------------------------------------------------
 
 ## Project Checklist
 
